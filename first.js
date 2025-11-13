@@ -8,3 +8,6 @@ const footer = "Footer added in our website";
 console.log(footer);
 let payment = "Payment gateway is integrated";
 console.log(payment);
+
+let upi = "Integrated upi";
+console.log(upi);
